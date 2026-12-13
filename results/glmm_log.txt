@@ -1,0 +1,51 @@
+Input : /home/claude/repo/derived/trial_level_analyzed.csv 
+Output: /home/claude/repo/results/glmm 
+Column mapping used:
+                        pid                         app 
+              "participant"                       "app" 
+                      clear                       level 
+               "frClearFov"                   "frLevel" 
+                     frmode                     profile 
+                   "frMode"                 "condition" 
+                   practice                     correct 
+                 "practice"                   "correct" 
+                  event_cls                    is_event 
+                "eventKind"                     "event" 
+                     target                    selected 
+                 "cardName"                          NA 
+                  responded                      sel_ms 
+                "responded"               "selectionMs" 
+                      fg_ms                   order_pos 
+      "firstGazeOnTargetMs" "session_position_verified" 
+
+Event indicator derived from: column 'event'
+Event-class values found:
+
+         Danger Missing Warning 
+   2700    1858    1638    1904 
+Event (1) vs catch (0) trials:
+
+   0    1 
+2700 5400 
+Participants: 27 total, 27 complete cases
+Main trials analysed: 8100 (FR 7290, Native 810)
+Session order: timestamp-verified (verified_order.csv); 15 first-DFR / 12 first-FFR; logged order differed for 0 participants
+
+Equivalence / sensitivity:
+   n mean_diff_pp sd_diff_pp se_pp      t df     p ci95_lo ci95_hi ci90_lo
+1 27       -1.097      12.62 2.429 -0.452 26 0.655   -6.09   3.895   -5.24
+  ci90_hi tost_p_3pp tost_p_5pp tost_p_6pp min_equiv_margin_pp mde80_pp
+1   3.045       0.22       0.06      0.027                5.24    7.069
+
+Fitting Model 1 (overall correctness, foveated trials)...
+Foveated event trials for Model 2: 4860
+
+Fitting Model 2 (correct card, foveated event trials)...
+
+Fitting Model 3 (native DiD)...
+  app is.finite(fg_ms)
+1 FFR        0.8477366
+2 DFR        0.8333333
+
+Done. Outputs written to /home/claude/repo/results/glmm 
+Copy results/glmm/tables next to the .tex file (as ./tables/) and recompile.

@@ -1,0 +1,3 @@
+app,main_trials,fr_trials,fr_event,fr_catch,native_trials,native_event,native_catch,frMode_gaze_custom,frMode_custom,fr_event_with_first_gaze,gazeLossPct_gt0,first_session
+FFR,4050,3645,2430,1215,405,270,135,0,3645,2060,0,12
+DFR,4050,3645,2430,1215,405,270,135,3644,1,2025,0,15

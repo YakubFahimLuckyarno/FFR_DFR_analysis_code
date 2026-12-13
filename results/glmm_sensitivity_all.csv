@@ -1,0 +1,2 @@
+"participants","trials","odds_ratio_DFR_vs_FFR","lcl","ucl","lrt_chisq","lrt_p","singular"
+31,8295,0.971562213593281,0.774253350672017,1.21915279289781,0.0618586216751282,0.803582068594433,FALSE

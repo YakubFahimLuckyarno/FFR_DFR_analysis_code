@@ -1,0 +1,37 @@
+\begin{table}[!t]
+\caption{Likelihood-Ratio Tests from Binomial GLMMs (Complete Cases, $n=27$)}
+\label{tab:glmm}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\textbf{Term} & $\chi^2$ & \textbf{df} & $p$\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{M1: overall correctness, 7,290 foveated trials}}\\
+Mode x clear field x level & 8.69 & 4 & 0.069\\
+Mode x clear field & 3.96 & 2 & 0.138\\
+Mode x foveation level & 5.37 & 2 & 0.068\\
+Clear field x foveation level & 4.10 & 4 & 0.393\\
+Mode (FFR vs DFR) & 0.17 & 1 & 0.679\\
+Clear field & 0.32 & 2 & 0.854\\
+Foveation level & 0.42 & 2 & 0.809\\
+Session position & 0.50 & 1 & 0.479\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{M2: correct card, 4,860 foveated event trials}}\\
+Mode (FFR vs DFR) & 0.08 & 1 & 0.780\\
+Clear field & 0.10 & 2 & 0.953\\
+Foveation level & 0.37 & 2 & 0.830\\
+Anomaly class & 44.67 & 2 & $<$0.001\\
+Indicator (card identity/position) & 352.62 & 3 & $<$0.001\\
+Mode x anomaly class & 4.52 & 2 & 0.104\\
+Mode x indicator & 8.79 & 3 & 0.032\\
+Session position & 0.08 & 1 & 0.782\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{M3: native difference-in-differences, 8,100 trials}}\\
+Mode x foveation on (DiD, correctness) & 1.26 & 1 & 0.263\\
+Mode x foveation on (DiD, log first gaze) & 0.16 & 1 & 0.689\\
+\bottomrule
+\end{tabular*}
+\par\vspace{1mm}\parbox{\columnwidth}{\footnotesize
+Random effects: M1 (1 + app | participant); M2 (1 + app | participant); M3 (1 + app | participant). Sum-to-zero contrasts; main effects tested in the additive model, two-way terms in the two-way model. Timestamp-verified session position included as a covariate. First-gaze DiD uses a Gaussian LMM on log latency. All tests exploratory and unadjusted.
+}
+\end{table}

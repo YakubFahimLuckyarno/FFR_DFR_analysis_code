@@ -1,0 +1,91 @@
+=== Table 3: dataset accounting and telemetry audit ===
+participants: 27 complete of 31 enrolled; main trials 8100
+{'app': 'FFR', 'main_trials': 4050, 'fr_trials': 3645, 'fr_event': 2430, 'fr_catch': 1215, 'native_trials': 405, 'native_event': 270, 'native_catch': 135, 'frMode_gaze_custom': 0, 'frMode_custom': 3645, 'fr_event_with_first_gaze': 2060, 'gazeLossPct_gt0': 0, 'first_session': 12}
+{'app': 'DFR', 'main_trials': 4050, 'fr_trials': 3645, 'fr_event': 2430, 'fr_catch': 1215, 'native_trials': 405, 'native_event': 270, 'native_catch': 135, 'frMode_gaze_custom': 3644, 'frMode_custom': 1, 'fr_event_with_first_gaze': 2025, 'gazeLossPct_gt0': 0, 'first_session': 15}
+gazeSource == 'eye' on all trials: True
+saccadeLatencyMs empty: True; fixationWaitMs empty: True
+logged appOrder disagrees with verified order: 11 of 27 participants
+
+=== Sect. 4.2: logged trial timing ===
+eventMs median: 2017 ms
+selectionMs - firstGazeOnTargetMs median (responded event trials): 1015 ms
+responseSource values among responses: {'gaze': 3588}
+
+=== Table 4 Panel A_foveated (DFR - FFR [95% CI]) ===
+Overall correctness C (%)                        FFR    68.40 (17.89)  DFR    67.30 (17.88)  -1.10 [-6.09, +3.89], t(26)=-0.452, p=0.6551
+Event hit rate H (%)                             FFR    59.51 (23.26)  DFR    61.23 (22.01)  +1.73 [-5.30, +8.75], t(26)=+0.506, p=0.6173
+False-alarm rate F (%)                           FFR     9.47 (7.41)  DFR    14.57 (15.24)  +5.10 [-0.99, +11.20], t(26)=+1.721, p=0.09711
+Correct event-card identification C_card (%)     FFR    57.33 (25.53)  DFR    58.23 (24.21)  +0.91 [-6.54, +8.35], t(26)=+0.250, p=0.8046
+Sensitivity d'                                   FFR     1.65 (0.93)  DFR     1.59 (1.00)  -0.06 [-0.40, +0.28], t(26)=-0.367, p=0.7162
+Correct selection latency T_sel (ms)             FFR  1577.71 (120.36)  DFR  1552.65 (87.49)  -25.06 [-67.73, +17.60], t(26)=-1.207, p=0.2381
+First target gaze T_fg (ms)                      FFR   603.44 (97.49)  DFR   564.50 (106.10)  -38.94 [-60.09, -17.80], t(26)=-3.786, p=0.0008156
+
+=== Table 4 Panel B_native (DFR - FFR [95% CI]) ===
+Overall correctness C (%)                        FFR    68.89 (19.48)  DFR    71.36 (21.94)  +2.47 [-3.79, +8.72], t(26)=+0.811, p=0.4246
+Event hit rate H (%)                             FFR    60.74 (25.56)  DFR    63.33 (29.61)  +2.59 [-7.32, +12.50], t(26)=+0.538, p=0.5953
+False-alarm rate F (%)                           FFR     9.63 (17.86)  DFR    10.37 (18.70)  +0.74 [-8.69, +10.17], t(26)=+0.161, p=0.873
+Correct event-card identification C_card (%)     FFR    58.15 (26.90)  DFR    62.22 (29.91)  +4.07 [-6.29, +14.44], t(26)=+0.808, p=0.4265
+Sensitivity d'                                   FFR     1.37 (0.90)  DFR     1.43 (1.06)  +0.05 [-0.23, +0.34], t(26)=+0.381, p=0.7067
+Correct selection latency T_sel (ms)             FFR  1566.23 (135.61)  DFR  1550.82 (161.35)  -17.17 [-102.68, +68.35], t(24)=-0.414, p=0.6823
+First target gaze T_fg (ms)                      FFR   662.74 (281.82)  DFR   561.31 (119.51)  -101.43 [-200.55, -2.30], t(26)=-2.103, p=0.04528
+
+=== Table 4 Panel C: difference-in-differences (FR - Native within each app) ===
+Overall correctness C (%)                        FFR -0.49  DFR -4.06  -3.57 [-9.39, +2.25], t(26)=-1.260, p=0.219
+First target gaze T_fg (ms)                      FFR -59.30  DFR +3.19  +62.48 [-37.03, +161.99], t(26)=+1.291, p=0.2082
+
+=== Sect. 5.2: pooled foveated trial totals ===
+FFR: correct 2493/3645 (68.40%), hits 1446/2430 (59.51%), false alarms 115/1215 (9.47%), correct card 1393/2430 (57.33%), first gaze logged 2060/2430 (84.8%)
+DFR: correct 2453/3645 (67.30%), hits 1488/2430 (61.23%), false alarms 177/1215 (14.57%), correct card 1415/2430 (58.23%), first gaze logged 2025/2430 (83.3%)
+
+=== Sect. 5.2: equivalence bound and sensitivity power (primary outcome C) ===
+90% CI [-5.24, +3.05] pp; TOST p (+/-5 pp) = 0.060; TOST p (+/-6 pp) = 0.027; smallest bound = 5.24 pp
+SD of paired difference = 12.62 pp; MDE (80% power, two-sided alpha .05) = 7.07 pp
+
+=== Sect. 5.2: within-application FR - Native (overall correctness) ===
+FFR: FR 68.40% vs Native 68.89%  -0.494 [-5.380, +4.392], t(26)=-0.208, p=0.837
+DFR: FR 67.30% vs Native 71.36%  -4.060 [-8.353, +0.232], t(26)=-1.944, p=0.06273
+
+=== Sect. 5.3.1: session period (second application - first application) ===
+C       second 68.50 vs first 67.19  +1.317 [-3.667, +6.301], t(26)=+0.543, p=0.5917
+dprime  second 1.73 vs first 1.50  +0.236 [-0.088, +0.560], t(26)=+1.499, p=0.1459
+T_sel   second 1563.19 vs first 1567.17  -3.983 [-47.803, +39.836], t(26)=-0.187, p=0.8532
+T_fg    second 591.50 vs first 576.44  +15.056 [-10.572, +40.683], t(26)=+1.208, p=0.2381
+DFR - FFR C, DFR-first (n=15): -2.17 +/- 9.77
+DFR - FFR C, FFR-first (n=12): +0.25 +/- 15.86
+DFR - FFR T_fg, DFR-first (n=15): -48.60 +/- 55.42
+DFR - FFR T_fg, FFR-first (n=12): -26.88 +/- 50.59
+
+=== Table 5: correct card identification by anomaly class ===
+             n         pct       
+app        DFR  FFR    DFR    FFR
+eventKind                        
+Danger     839  839  64.84  60.67
+Missing    735  735  50.88  52.65
+Warning    856  856  58.06  58.06
+
+=== Fig. 7: overall correctness by profile ===
+             n         pct        diff_pp
+app        DFR  FFR    DFR    FFR        
+condition                                
+s-L        405  405  71.85  67.16    4.69
+s-M        405  405  62.47  68.89   -6.42
+s-H        405  405  69.14  68.40    0.74
+m-L        405  405  65.19  69.14   -3.95
+m-M        405  405  65.68  71.11   -5.43
+m-H        405  405  65.68  67.90   -2.22
+l-L        405  405  66.17  70.37   -4.20
+l-M        405  405  68.64  68.64    0.00
+l-H        405  405  70.86  63.95    6.91
+
+=== Fig. 8: correct card identification by indicator ===
+               n         pct        diff_pp
+app          DFR  FFR    DFR    FFR        
+cardName                                   
+AirQuality   596  596  44.13  46.81   -2.68
+Humidity     615  615  45.53  47.97   -2.44
+Illuminance  613  613  70.96  68.52    2.45
+Temperature  606  606  72.11  65.84    6.27
+
+=== Sensitivity analyses ===
+all identifiers with foveated trials in both apps (n=31, 8295 foveated trials): C -0.63 [-4.99, +3.73], t(30)=-0.293, p=0.7714
+excluding the DFR trial logged as frMode=custom (1 trial): C -1.11 [-6.12, +3.89], t(26)=-0.458, p=0.6511
